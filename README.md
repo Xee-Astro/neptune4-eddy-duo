@@ -4,6 +4,12 @@ Use the BIGTREETECH Eddy Duo V1 USB probe for continuous bed mesh scanning on th
 
 **Start with the [requirements and installation guide](docs/INSTALL.md).** It covers Eddy USB firmware, mount offsets, height calibration, and the first scan. The included OrcaSlicer machine preset uses the first-layer footprint to choose the Eddy-only or hybrid mesh automatically.
 
+The [printable Eddy saddle mount](eddy_saddle_print.stl) was used on the reference Neptune 4 non-Pro.
+
+## Disclaimer
+
+This is an unofficial community project for the original Neptune 4 non-Pro. The firmware port and printed saddle were used together on one printer. Fit, probe height, and usable travel depend on your mount and printer. You are responsible for verifying them before use. An incorrect offset can drive the nozzle or bracket into the bed. Keep the stock Z probe connected and supervise the first homing move and small test scan with the stop control within reach.
+
 | Console command | What it does |
 | --- | --- |
 | `EDMSH` | Homes and scans the configured rectangle along X and Y at 150 mm/s and nozzle Z2. Saves the 900 intersections as a 30 × 30 profile named `eddy`. Load it with `BED_MESH_PROFILE LOAD=eddy`. |

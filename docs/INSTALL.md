@@ -21,6 +21,8 @@ python3 -c 'import numpy; print(numpy.__version__)'
 ls ~/klipper/klippy/extras/gcode_shell_command.py
 ```
 
+**Before flashing or moving the printer.** This community port was tested on one original Neptune 4 non-Pro. The supplied UF2 is for the **Eddy Duo V1**. Flashing it to the printer mainboard can disable the printer. Verify the USB device identity first. After fitting the saddle, measure your own offsets and supervise the first homing move and small scan. See the [project disclaimer](../README.md#disclaimer).
+
 ## 1. Prepare the sensor firmware
 
 The included UF2 targets the **Eddy Duo V1’s RP2040**. Verify its SHA-256 from the repository root.
@@ -58,6 +60,8 @@ cp -n printer-config/edmsh.cfg printer-config/eddy.cfg printer-config/eddy-hybri
 Edit `~/eddy-supermesh/bench-line.cfg` and replace the serial placeholder with the normal-mode path found in step 1. Leave the stock printer config active during calibration. The initial single-reading example in `firmware-and-reader/` serves a separate bench test. Only one process can open the Eddy serial device at a time.
 
 ## 3. Measure your mount and calibrate
+
+The [Eddy saddle mount STL](../eddy_saddle_print.stl) is the part used to mount the Eddy Duo V1 on the reference printer. After fitting the saddle, check that the coil face sits above the nozzle tip and that the bracket and cable clear the bed clips and frame throughout travel.
 
 Measure the coil-center X and Y offsets **from the nozzle**. X right and Y toward the back are positive. The reference installation used X0, Y−58 mm, a coil face about 2.5–3 mm above the nozzle, and coil-center coverage of X16–218.8 and Y18–167 mm. Those values describe one mount. Verify clearance and usable sensor response throughout your own rectangle.
 
