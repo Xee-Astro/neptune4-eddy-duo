@@ -1,0 +1,20 @@
+[mcu]
+serial: /dev/serial/by-id/REPLACE_DUO
+restart_method: command
+[printer]
+kinematics: none
+max_velocity: 1
+max_accel: 1
+[bed_mesh]
+mesh_min: 15,21
+mesh_max: 210,211
+probe_count: 6,6
+horizontal_move_z: 5
+algorithm: bicubic
+[eddy_supermesh]
+i2c_bus: i2c0f
+i2c_mcu: mcu
+i2c_speed: 100000
+[eddy_grid_fifo]
+
+[eddy_btt_calibration]

@@ -1,0 +1,85 @@
+{
+  "bed_mesh_max": "225,225",
+  "bed_mesh_min": "0,0",
+  "bed_mesh_probe_distance": "10,10",
+  "from": "User",
+  "inherits": "Elegoo Neptune 4 (0.4 nozzle)",
+  "is_custom_defined": "0",
+  "z_hop": [
+    "0"
+  ],
+  "z_hop_types": [
+    "Normal Lift"
+  ],
+  "wipe": [
+    "0"
+  ],
+  "wipe_distance": [
+    "0"
+  ],
+  "retraction_minimum_travel": [
+    "3.0"
+  ],
+  "retraction_speed": [
+    "60"
+  ],
+  "deretraction_speed": [
+    "60"
+  ],
+  "machine_max_jerk_x": [
+    "9",
+    "9"
+  ],
+  "machine_max_jerk_y": [
+    "9",
+    "9"
+  ],
+  "machine_max_jerk_e": [
+    "5",
+    "5"
+  ],
+  "machine_max_acceleration_extruding": [
+    "5000",
+    "5000"
+  ],
+  "machine_max_acceleration_retracting": [
+    "5000",
+    "5000"
+  ],
+  "machine_max_acceleration_travel": [
+    "5000",
+    "5000"
+  ],
+  "machine_max_acceleration_x": [
+    "5000",
+    "5000"
+  ],
+  "machine_max_acceleration_y": [
+    "5000",
+    "5000"
+  ],
+  "machine_max_speed_x": [
+    "500",
+    "500"
+  ],
+  "machine_max_speed_y": [
+    "500",
+    "500"
+  ],
+  "max_layer_height": [
+    "0.32"
+  ],
+  "machine_start_gcode": ";===== Eddy Hybrid Mode =====\nM400\nM220 S100\nM221 S100\nM104 S140\nM190 S[bed_temperature_initial_layer_single]\nG90\n; ==================== BED MESH ====================\nSMART_EDDY_MESH MESH_MIN={first_layer_print_min[0]},{first_layer_print_min[1]} MESH_MAX={first_layer_print_max[0]},{first_layer_print_max[1]}\n; =================================================\nG1 Z10 F300\nG1 X{print_bed_max[0]*0.5-50} Y0.5 F6000\nG1 Z{initial_layer_print_height} F300\nM109 S[nozzle_temperature_initial_layer]\nG92 E0\nG1 X{print_bed_max[0]*0.5+50} E20 F400\nG1 Z{initial_layer_print_height + 0.2} F120.0\nG1 X{print_bed_max[0]*0.5+47} F3000\nG92 E0\n;LAYER_COUNT:[total_layer_count]\n;LAYER:0",
+  "name": "Elegoo Neptune 4 0.4 nozzle - Eddy Hybrid",
+  "printer_settings_id": "Elegoo Neptune 4 0.4 nozzle - Eddy Hybrid",
+  "version": "1.5.0.7",
+  "change_filament_gcode": "M600\n",
+  "single_extruder_multi_materials": "1",
+  "host_type": "octoprint",
+  "printable_area": [
+    "0x0",
+    "225x0",
+    "225x225",
+    "0x225"
+  ]
+}

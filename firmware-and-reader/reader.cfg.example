@@ -1,0 +1,17 @@
+# Example for a SEPARATE legacy Klippy process that owns only the Eddy.
+# Replace the serial path with the Duo's actual normal-mode by-id path.
+# Give this process its own input PTY, API socket and log.
+[mcu]
+serial: /dev/serial/by-id/REPLACE_WITH_EDDY_USB_SERIAL
+restart_method: command
+
+[printer]
+kinematics: none
+max_velocity: 1
+max_accel: 1
+
+[eddy_reader]
+# Hardware I2C on the Duo: SDA gpio20, SCL gpio21.
+i2c_bus: i2c0f
+i2c_speed: 100000
+drive_current: 15

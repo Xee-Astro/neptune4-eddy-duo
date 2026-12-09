@@ -1,8 +1,8 @@
-# Eddy Duo bed meshing for the stock Elegoo Neptune 4
+# BTT Eddy Duo V1 on Elegoo Neptune 4 with stock Klipper
 
-This community port adds a USB BIGTREETECH Eddy Duo V1 to the original Neptune 4 running Elegoo’s legacy Klipper. The stock probe keeps its Z-homing role. A second Klippy process on the same printer reads the Eddy, and the main process builds native Klipper bed mesh profiles.
+Use the BIGTREETECH Eddy Duo V1 USB probe for continuous bed mesh scanning on the original Elegoo Neptune 4 (non-Pro) running stock Elegoo Klipper. The Eddy scans a 30 × 30 grid in both directions. The original inductive probe still handles Z homing and measures the area beyond the Eddy’s reach when a print needs it.
 
-**Start with the [requirements and installation guide](docs/INSTALL.md).** It covers firmware, mounting geometry, calibration, the first scan, OrcaSlicer and rollback.
+**Start with the [requirements and installation guide](docs/INSTALL.md).** It covers Eddy USB firmware, mount offsets, height calibration, and the first scan. The included OrcaSlicer machine preset uses the first-layer footprint to choose the Eddy-only or hybrid mesh automatically.
 
 | Console command | What it does |
 | --- | --- |
